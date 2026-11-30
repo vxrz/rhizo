@@ -24,7 +24,7 @@ serde_json.workspace = true
 rfd = "0.17"
 # The text pane's copy and paste.
 arboard = { version = "3.7", default-features = false }
-vello = "0.11"
+vello = "0.12"
 winit = "0.30.13"
 pollster = "1.0"
 miette = { workspace = true, features = ["fancy"] }
